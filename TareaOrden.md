@@ -1,3 +1,10 @@
+## Bibliotecas
+
+```
+  implementation 'org.springframework.android:spring-android-rest-template:2.0.0.M3'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.3.2'
+```
+
 ## Tarea Orden
 
 ```

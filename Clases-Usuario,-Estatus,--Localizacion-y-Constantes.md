@@ -39,13 +39,12 @@ class Localizacion {
 ## Clase Constantes
 ```
 
-import com.fasterxml.jackson.annotation.JsonIgnoreProperties
+object Constantes {
+var milati:Double?=null
+var milongi:Double?=null
+    var usuarios:Array<Usuario>?=null
 
-@JsonIgnoreProperties(ignoreUnknown = true)
-class Localizacion {
 
-    var lat:Double?=null
-    var lon:Double?=null
 }
 ```
 
